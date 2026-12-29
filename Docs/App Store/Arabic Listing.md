@@ -11,10 +11,10 @@ Modeled on Al-Islam's `Docs/App Store/Arabic Listing.md`, whose style and glossa
 |---|---|---|
 | Name | 30 | No |
 | Subtitle | 30 | No |
-| Keywords | 100 | No |
 | Promotional Text | 170 | Yes |
 | Description | 4,000 | No |
 | What's New | 4,000 | No |
+| Keywords | 100 | No |
 
 ## Guidelines
 
@@ -46,10 +46,8 @@ Modeled on Al-Islam's `Docs/App Store/Arabic Listing.md`, whose style and glossa
 
 ## 1. Name
 
-Names are unique across the store, so a bare القرآن will not be accepted. Each option keeps القرآن first,
+Names are unique across the store, so a bare القرآن will not be accepted. The name keeps القرآن first,
 then a short descriptor after a separator, as the English name does with "|".
-
-**Recommended:**
 
 ```
 القرآن | مصحف، تفسير، تجويد
@@ -57,36 +55,11 @@ then a short descriptor after a separator, as the English name does with "|".
 
 **27 / 30 characters.**
 
-Three bare search words, as Al-Islam's recommended name does: the mushaf (page mode), tafsir and tajweed.
+Three bare search words, as Al-Islam's Arabic name does: the mushaf (page mode), tafsir and tajweed.
 Each is a search term of its own (no و attached to it). The English "Beginner Quran" matters less to a
-reader who already reads Arabic; it is Alternate A.
-
-**Alternate A:**
-
-```
-القرآن | مصحف للمبتدئين
-```
-
-**23 / 30 characters.**
-
-Closest to the English name, and للمبتدئين is how "القرآن للمبتدئين" and "تجويد للمبتدئين" are typed. With
-it, use the subtitle تفسير، تجويد، تلاوة، حفظ (24 characters), and in the keyword field replace اعراب with
-قراءات.
-
-**Alternate B:**
-
-```
-القرآن الكريم | مصحف، تفسير
-```
-
-**27 / 30 characters.**
-
-Puts "القرآن الكريم", the most common Quran search, in the name, but drops تجويد. With it, replace الكريم
-in the keyword field with تجويد.
+reader who already reads Arabic.
 
 ## 2. Subtitle
-
-**Recommended** (with the recommended name):
 
 ```
 تلاوة، حفظ، القراءات العشر
@@ -97,49 +70,7 @@ in the keyword field with تجويد.
 Recitation (over 60 reciters), memorization (the Quran Planner, the Revision plan and Test Mode) and the Ten
 Qiraat, the app's most distinctive feature.
 
-**Alternate:**
-
-```
-تلاوة، حفظ، مراجعة، ختمة
-```
-
-**24 / 30 characters.**
-
-All memorization. With it, replace مراجعة and ختمة in the keyword field with قراءات and العشر.
-
-## 3. Keywords
-
-Written for the recommended name and subtitle. No word repeats one of theirs (القرآن، مصحف، تفسير، تجويد،
-تلاوة، حفظ، القراءات، العشر); as in Al-Islam's field, a word without ال or without its madda is a search
-term of its own. If an alternate ships, re-check that and swap in the words it dropped.
-
-```
-القران,قران,الكريم,ابن,كثير,السعدي,سورة,جزء,ختمة,ورد,مراجعة,تحفيظ,ورش,قالون,اعراب,تعليم,اذكار,دعاء
-```
-
-**98 / 100 characters.**
-
-Why these terms:
-- **القران، قران، الكريم:** the name has القرآن with the madda; these add the spelling without it that
-  most people type, the form without ال, and الكريم for "القرآن الكريم".
-- **ابن، كثير، السعدي:** "تفسير ابن كثير" and "تفسير السعدي", two of the most searched tafsirs, both in the
-  app (with the name's تفسير); Ibn Kathir is also one of the ten imams of the qiraat.
-- **سورة، جزء:** "سورة الكهف", "جزء عم" and every search that starts with سورة or جزء.
-- **ختمة، ورد، مراجعة، تحفيظ:** the Quran Planner (a khatm with a daily amount), the Revision plan, and
-  "تحفيظ القرآن" (with Test Mode).
-- **ورش، قالون:** "مصحف ورش" and "مصحف قالون", two of the twenty riwayat, the readings of North and West
-  Africa.
-- **اعراب:** Word Study's grammar, for "اعراب القرآن".
-- **تعليم:** "تعليم القرآن" and "تعليم التجويد", with the Reading Test and the Tajweed Course.
-- **اذكار، دعاء:** the Islam tab's adhkar and dua collections.
-
-Left out for room, to rotate in from App Analytics: قرآن، المصحف، الطبري، حفص، حصن، مسلم (for "حصن المسلم")،
-تسبيح، للمبتدئين، معاني، تدبر، رمضان. Deliberately excluded: prayer terms (مواقيت، أذان، قبلة), since
-Al-Quran has no prayer times, and reciters' names until each one is checked against the app's reciter list.
-If Apple's Arabic search turns out to fold the madda (آ to ا) or to ignore ال, القران and قران are
-redundant and are the first to swap.
-
-## 4. Promotional Text
+## 3. Promotional Text
 
 Leads with the Arabic interface. Update it with the next release like the English one.
 
@@ -149,7 +80,7 @@ Leads with the Arabic interface. Update it with the next release like the Englis
 
 **166 / 170 characters.**
 
-## 5. Description
+## 4. Description
 
 An Arabic rendering of `App Store Description.md`, section for section, with the English ALL-CAPS headers as
 short Arabic headings on their own lines. Three differences from the English:
@@ -207,7 +138,7 @@ short Arabic headings on their own lines. Three differences from the English:
 
 **3,098 / 4,000 characters.**
 
-## 6. What's New
+## 5. What's New
 
 Version 2.6.6, the release that adds the Arabic interface. The Arabic interface and the choice of
 language come first, unchanged; the language section gains one line saying the app speaks Urdu too
@@ -263,6 +194,38 @@ Translation notes:
 ```
 
 **2,063 / 4,000 characters.**
+
+## 6. Keywords
+
+Written for the name and subtitle above. No word repeats one of theirs (القرآن، مصحف، تفسير، تجويد،
+تلاوة، حفظ، القراءات، العشر); as in Al-Islam's field, a word without ال or without its madda is a search
+term of its own.
+
+```
+القران,قران,الكريم,ابن,كثير,السعدي,سورة,جزء,ختمة,ورد,مراجعة,تحفيظ,ورش,قالون,اعراب,تعليم,اذكار,دعاء
+```
+
+**98 / 100 characters.**
+
+Why these terms:
+- **القران، قران، الكريم:** the name has القرآن with the madda; these add the spelling without it that
+  most people type, the form without ال, and الكريم for "القرآن الكريم".
+- **ابن، كثير، السعدي:** "تفسير ابن كثير" and "تفسير السعدي", two of the most searched tafsirs, both in the
+  app (with the name's تفسير); Ibn Kathir is also one of the ten imams of the qiraat.
+- **سورة، جزء:** "سورة الكهف", "جزء عم" and every search that starts with سورة or جزء.
+- **ختمة، ورد، مراجعة، تحفيظ:** the Quran Planner (a khatm with a daily amount), the Revision plan, and
+  "تحفيظ القرآن" (with Test Mode).
+- **ورش، قالون:** "مصحف ورش" and "مصحف قالون", two of the twenty riwayat, the readings of North and West
+  Africa.
+- **اعراب:** Word Study's grammar, for "اعراب القرآن".
+- **تعليم:** "تعليم القرآن" and "تعليم التجويد", with the Reading Test and the Tajweed Course.
+- **اذكار، دعاء:** the Islam tab's adhkar and dua collections.
+
+Left out for room, to rotate in from App Analytics: قرآن، المصحف، الطبري، حفص، حصن، مسلم (for "حصن المسلم")،
+تسبيح، للمبتدئين، معاني، تدبر، رمضان. Deliberately excluded: prayer terms (مواقيت، أذان، قبلة), since
+Al-Quran has no prayer times, and reciters' names until each one is checked against the app's reciter list.
+If Apple's Arabic search turns out to fold the madda (آ to ا) or to ignore ال, القران and قران are
+redundant and are the first to swap.
 
 ## Glossary
 

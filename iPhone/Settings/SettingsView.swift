@@ -1380,7 +1380,7 @@ struct SettingsView: View {
 
             Button {
                 settings.hapticFeedback()
-                UIPasteboard.general.string = "itms-apps://itunes.apple.com/app/id6449729655?action=write-review"
+                UIPasteboard.general.string = "itms-apps://itunes.apple.com/app/id\(AppIdentifiers.appStoreID)?action=write-review"
             } label: {
                 HStack {
                     Image(systemName: "doc.on.doc")
@@ -1485,7 +1485,7 @@ struct SettingsView: View {
         // No withAnimation: opening a URL animates nothing, and the empty transaction leaked a
         // .smooth() curve onto any incidental state change on the same runloop tick.
         do {
-            if let url = URL(string: "itms-apps://itunes.apple.com/app/id6449729655?action=write-review") {
+            if let url = URL(string: "itms-apps://itunes.apple.com/app/id\(AppIdentifiers.appStoreID)?action=write-review") {
                 UIApplication.shared.open(url)
             }
         }

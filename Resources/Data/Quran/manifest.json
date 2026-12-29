@@ -4,10 +4,10 @@
   "packs": [
     {
       "blocks": 4,
-      "bytes": 948856,
+      "bytes": 948904,
       "name": "quran",
       "records": 114,
-      "sha256": "2e7af35745a8a0f5faae26e5627487ad7472a61f3e41d739aa98f91d044003f1",
+      "sha256": "6af44c1456da4ca499d508becb7e1daae5cbf760b77977ca84e85a52fb340795",
       "sourceBytes": 4663906,
       "units": 6236
     },

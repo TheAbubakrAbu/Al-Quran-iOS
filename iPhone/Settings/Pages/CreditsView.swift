@@ -675,6 +675,14 @@ struct AboutAppView: View {
     private static var version: String {
         Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0"
     }
+    /// Contact's mail draft, its subject the app's own name from the bundle.
+    private static var contactURL: URL? {
+        let info = Bundle.main.infoDictionary
+        let name = info?["CFBundleDisplayName"] as? String ?? info?["CFBundleName"] as? String ?? AppIdentifiers.appName
+        var components = URLComponents(string: "mailto:\(email)")
+        components?.queryItems = [URLQueryItem(name: "subject", value: name)]
+        return components?.url
+    }
 
     var body: some View {
         SheetNavigationContainer {
@@ -735,7 +743,7 @@ struct AboutAppView: View {
                             }
                         }
                     }
-                    if let url = URL(string: "mailto:\(Self.email)") {
+                    if let url = Self.contactURL {
                         Link(destination: url) {
                             aboutRow(String(localized: "Contact"), systemImage: "envelope.fill", detail: Self.email)
                         }

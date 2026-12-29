@@ -4939,7 +4939,9 @@ struct QuranView: View {
         var last: (surah: Surah, ayah: Ayah)? = nil
         for surah in quranData.quran where surah.id >= range.start.surah {
             if let next = range.next, surah.id > next.surah { break }
-            for ayah in surah.ayahs {
+            // Only the ayahs the displayed riwayah has: the data also carries the numbers other riwayat
+            // reach (an-Nas has a 114:7 in some), which "hizb 60" counted and ended on, a blank row.
+            for ayah in surah.ayahs where ayah.existsInQiraah(settings.displayQiraahForArabic, surahID: surah.id) {
                 if surah.id == range.start.surah, ayah.id < range.start.ayah { continue }
                 if let next = range.next, surah.id == next.surah, ayah.id >= next.ayah { break }
                 count += 1
@@ -5983,6 +5985,10 @@ enum QuranSemanticCorpus {
     /// Positional (surah, ayah) map matching the corpus's build order - mushaf order over the
     /// full Hafs ayah set, independent of the display qiraah so the corpus never rebuilds on a
     /// riwayah switch. Rebuilt cheaply each launch (the vectors themselves load from disk).
+    ///
+    /// Hafs's 6,236 and no more: with another reading loaded, `Surah.ayahs` has 50 slots of that reading's numbering, empty
+    /// here. Counted, they made the shipped vectors fit only the readers who show other readings, and everyone else's phone
+    /// built its own on the first question (2026-12-26).
     @MainActor static var ayahMap: [(surah: Int, ayah: Int)] = []
 
     /// Fingerprint of the bundled Quran source (size + mtime), folded into the corpus version. The
@@ -6023,7 +6029,7 @@ enum QuranSemanticCorpus {
             var map: [(Int, Int)] = []
             map.reserveCapacity(6236)
             for surah in quranData.quran {
-                for ayah in surah.ayahs {
+                for ayah in surah.ayahs where ayah.existsInQiraah(nil) {
                     map.append((surah.id, ayah.id))
                 }
             }
@@ -6043,9 +6049,9 @@ enum QuranSemanticCorpus {
     @MainActor
     static func texts(quranData: QuranData) -> [String] {
         var texts: [String] = []
-        texts.reserveCapacity(6286)
+        texts.reserveCapacity(6236)
         for surah in quranData.quran {
-            for ayah in surah.ayahs {
+            for ayah in surah.ayahs where ayah.existsInQiraah(nil) {
                 texts.append("\(ayah.textEnglishSaheeh) \(ayah.textEnglishMustafa)")
             }
         }

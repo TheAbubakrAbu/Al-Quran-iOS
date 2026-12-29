@@ -14,10 +14,10 @@ Al-Islam's `Docs/App Store/Urdu Listing.md`, whose Urdu style it follows.
 |---|---|---|
 | Name | 30 | No |
 | Subtitle | 30 | No |
-| Keywords | 100 | No |
 | Promotional Text | 170 | Yes |
 | Description | 4,000 | No |
 | What's New | 4,000 | No |
+| Keywords | 100 | No |
 
 ## Guidelines
 
@@ -64,10 +64,8 @@ Al-Islam's `Docs/App Store/Urdu Listing.md`, whose Urdu style it follows.
 
 ## 1. Name
 
-Names are unique across the store, so a bare القرآن will not be accepted. Each option keeps القرآن first,
+Names are unique across the store, so a bare القرآن will not be accepted. The name keeps القرآن first,
 then a short descriptor after a separator, as the English name does with "|".
-
-**Recommended:**
 
 ```
 القرآن | تلاوت، تفسیر، تجوید
@@ -79,33 +77,7 @@ Three bare search words, the same shape as the Arabic name: recitation (over 60 
 tajweed. The Arabic name's مصحف becomes تلاوت: تلاوت is the everyday Urdu word ("قرآن کی تلاوت"), مصحف a
 bookish one, and page mode is still named in the description (مصحف موڈ).
 
-**Alternate A:**
-
-```
-القرآن | قرآن سیکھیں، تجوید
-```
-
-**27 / 30 characters.**
-
-Closest to the English name: Urdu says "قرآن سیکھیں" (learn the Quran) where English says "Beginner", and the
-bare قرآن joins the name. With it, use the subtitle تلاوت، تفسیر، حفظ، قراءات (25 characters), and in the
-keyword field replace تعلیم, which سیکھیں now covers, with عشرہ.
-
-**Alternate B:**
-
-```
-القرآن | قرآن مجید، تفسیر
-```
-
-**25 / 30 characters.**
-
-Puts "قرآن مجید", the name this listing gives the Quran and the most common formal Urdu one, in the name, but
-drops تلاوت and تجوید. With it, use the subtitle تلاوت، تجوید، حفظ، قراءات (25 characters), and in the keyword
-field replace مجید with دہرائی (97 characters).
-
 ## 2. Subtitle
-
-**Recommended** (with the recommended name):
 
 ```
 حفظ قرآن، دہرائی، قراءات عشرہ
@@ -118,52 +90,7 @@ distinctive feature. "حفظ قرآن" is how Urdu says it, and its bare قرآ�
 with ال, so this word is what the keyword field's مجید، پاک، شریف complete into قرآن مجید، قرآن پاک، قرآن
 شریف. The Arabic subtitle's تلاوة is in the name here.
 
-**Alternate:**
-
-```
-قرآن مجید، حفظ، قراءات عشرہ
-```
-
-**27 / 30 characters.**
-
-The phrase "قرآن مجید" whole, at the cost of دہرائی. With it, replace مجید in the keyword field with دہرائی
-(97 characters).
-
-## 3. Keywords
-
-Written for the recommended name and subtitle. No word repeats one of theirs (القرآن، تلاوت، تفسیر، تجوید،
-حفظ، قرآن، دہرائی، قراءات، عشرہ); as in the Arabic field, a word without its madda is a search term of its
-own. If an alternate ships, re-check that and swap in the words it dropped.
-
-```
-قران,مجید,پاک,شریف,پارہ,سورت,سورہ,قاری,حافظ,ختم,ترجمہ,ابن,کثیر,ناظرہ,تعلیم,عربی,اذکار,دعا,تسبیح
-```
-
-**95 / 100 characters.**
-
-Why these terms:
-- **قران، مجید، پاک، شریف:** the spelling without the madda that many people type, and the three words Urdu
-  adds to the Quran's name (قرآن مجید، قرآن پاک، قرآن شریف); with the subtitle's قرآن they cover all three
-  phrases.
-- **پارہ، سورت، سورہ:** a juz and a surah the ways Urdu writes them: سورت alone, and سورہ before a name
-  ("سورہ یاسین"). سورۃ is out: App Store Connect may refuse ۃ (see the Guidelines).
-- **قاری، حافظ، ختم:** a reciter (over 60 in the app), a hafiz (memorization and its Revision plan), and
-  "ختم قرآن" with the Quran Planner.
-- **ترجمہ:** "قرآن ترجمہ" and "ترجمے کے ساتھ". The translations are English, and the description says so
-  (انگریزی ترجمہ); if App Analytics shows these searchers leave, it is the first word to swap.
-- **ابن، کثیر:** "تفسیر ابن کثیر", with the name's تفسیر; the app has it in English and in Arabic.
-- **ناظرہ، تعلیم، عربی:** "ناظرہ قرآن" (reading the Quran from the page), "قرآن کی تعلیم" and "عربی حروف",
-  with the Reading Test and the Urdu Tajweed Course.
-- **اذکار، دعا، تسبیح:** the Islam tab's adhkar and dua collections and its tasbih counter.
-
-Left out for room, to rotate in from App Analytics: مصحف، رمضان، سیکھیں، قرآنی، and surah names
-(یاسین، رحمن، ملک، کہف). Deliberately excluded: prayer terms (نماز، اوقات، اذان، قبلہ), since Al-Quran has no
-prayer times; اردو (for "اردو ترجمہ"), since the app has no Urdu translation of the Quran; معارف (for "معارف
-القرآن"), since the app has that tafsir in English only and an Urdu search for it wants the Urdu original;
-and reciters' names until each one is checked against the app's reciter list. If Apple's Urdu search turns
-out to fold the madda (آ to ا), قران is redundant: it is the first to swap.
-
-## 4. Promotional Text
+## 3. Promotional Text
 
 Leads with the Urdu interface. Where the Arabic one names Siri in Arabic, this one names the Urdu tajweed
 course, since Siri has no Urdu. Update it with the next release like the English one.
@@ -174,7 +101,7 @@ course, since Siri has no Urdu. Update it with the next release like the English
 
 **168 / 170 characters.**
 
-## 5. Description
+## 4. Description
 
 An Urdu rendering of `App Store Description.md`, section for section, with the English ALL-CAPS headers as
 short Urdu headings on their own lines. It keeps the Arabic listing's three differences from the English
@@ -232,7 +159,7 @@ a line on the interface opens آپ کے انداز میں), and adds two of its 
 
 **3,405 / 4,000 characters.**
 
-## 6. What's New
+## 5. What's New
 
 Version 2.6.6, the release that adds the Urdu interface. The Urdu interface comes first: Al-Islam's Urdu sections اردو
 انٹرفیس and زبان کا انتخاب, adapted to Al-Quran. Al-Islam's hadith-book names and prayer-notification lines
@@ -293,6 +220,40 @@ Translation notes:
 ```
 
 **2,394 / 4,000 characters.**
+
+## 6. Keywords
+
+Written for the name and subtitle above. No word repeats one of theirs (القرآن، تلاوت، تفسیر، تجوید،
+حفظ، قرآن، دہرائی، قراءات، عشرہ); as in the Arabic field, a word without its madda is a search term of its
+own.
+
+```
+قران,مجید,پاک,شریف,پارہ,سورت,سورہ,قاری,حافظ,ختم,ترجمہ,ابن,کثیر,ناظرہ,تعلیم,عربی,اذکار,دعا,تسبیح
+```
+
+**95 / 100 characters.**
+
+Why these terms:
+- **قران، مجید، پاک، شریف:** the spelling without the madda that many people type, and the three words Urdu
+  adds to the Quran's name (قرآن مجید، قرآن پاک، قرآن شریف); with the subtitle's قرآن they cover all three
+  phrases.
+- **پارہ، سورت، سورہ:** a juz and a surah the ways Urdu writes them: سورت alone, and سورہ before a name
+  ("سورہ یاسین"). سورۃ is out: App Store Connect may refuse ۃ (see the Guidelines).
+- **قاری، حافظ، ختم:** a reciter (over 60 in the app), a hafiz (memorization and its Revision plan), and
+  "ختم قرآن" with the Quran Planner.
+- **ترجمہ:** "قرآن ترجمہ" and "ترجمے کے ساتھ". The translations are English, and the description says so
+  (انگریزی ترجمہ); if App Analytics shows these searchers leave, it is the first word to swap.
+- **ابن، کثیر:** "تفسیر ابن کثیر", with the name's تفسیر; the app has it in English and in Arabic.
+- **ناظرہ، تعلیم، عربی:** "ناظرہ قرآن" (reading the Quran from the page), "قرآن کی تعلیم" and "عربی حروف",
+  with the Reading Test and the Urdu Tajweed Course.
+- **اذکار، دعا، تسبیح:** the Islam tab's adhkar and dua collections and its tasbih counter.
+
+Left out for room, to rotate in from App Analytics: مصحف، رمضان، سیکھیں، قرآنی، and surah names
+(یاسین، رحمن، ملک، کہف). Deliberately excluded: prayer terms (نماز، اوقات، اذان، قبلہ), since Al-Quran has no
+prayer times; اردو (for "اردو ترجمہ"), since the app has no Urdu translation of the Quran; معارف (for "معارف
+القرآن"), since the app has that tafsir in English only and an Urdu search for it wants the Urdu original;
+and reciters' names until each one is checked against the app's reciter list. If Apple's Urdu search turns
+out to fold the madda (آ to ا), قران is redundant: it is the first to swap.
 
 ## Glossary
 

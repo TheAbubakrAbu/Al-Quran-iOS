@@ -259,7 +259,7 @@ private struct MainTabView: View {
                 selectedTab = .quran
                 if !LaunchWarmup.shared.isWarm { landOnQuranAfterWarm = true }
             }
-            // A tap on an ayah widget (`QuranDeepLink`, alislam://ayah/2/255) opens that ayah: the
+            // A tap on an ayah widget (`QuranDeepLink`, alquran://ayah/2/255) opens that ayah: the
             // same route a Sunnah reminder's tap takes, so page mode and list mode both land on it.
             .onOpenURL { url in
                 guard let target = QuranDeepLink.parseAyah(url) else { return }
@@ -295,6 +295,20 @@ private struct MainTabView: View {
             .task {
                 guard ProcessInfo.processInfo.arguments.contains("-auditPacks") else { return }
                 await Task.detached(priority: .utility) { PackAudit.run() }.value
+            }
+            // "-exportSemanticPacks" builds the Quran's AI vectors and writes them to Documents/semantic-packs, for
+            // Resources/Data/Semantic (see SemanticPackExport). Run it after quran.qpk changes; "-auditSemanticPacks"
+            // logs VALID or STALE for the shipped file.
+            .task {
+                let arguments = ProcessInfo.processInfo.arguments
+                let exports = arguments.contains("-exportSemanticPacks")
+                guard exports || arguments.contains("-auditSemanticPacks") else { return }
+                await AppReveal.waitUntilRevealed()
+                while QuranData.shared.quran.count < 114 {
+                    try? await Task.sleep(nanoseconds: 250_000_000)
+                    guard !Task.isCancelled else { return }
+                }
+                if exports { await SemanticPackExport.run() } else { SemanticPackExport.audit() }
             }
             #endif
             // Al-Quran: the reader's font/page prewarm.

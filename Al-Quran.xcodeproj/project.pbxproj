@@ -456,6 +456,8 @@
 		72F47A182B36BA1800FCF22C /* LaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72F479A82B367DE200FCF22C /* LaunchScreen.swift */; };
 		72F47A1B2B36BF0300FCF22C /* SplashScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72F47A1A2B36BF0300FCF22C /* SplashScreen.swift */; };
 		72F47A1C2B38E49100FCF22C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 729E23802B367CA800E1E0DA /* Assets.xcassets */; };
+		248519D80A8EDF8DA12EDE28 /* AppIcon Phone.icon in Resources */ = {isa = PBXBuildFile; fileRef = BF15B789EF00902B4D8E57FB /* AppIcon Phone.icon */; };
+		6C6E6DFA6A160F491CEC0E48 /* AppIcon Watch.icon in Resources */ = {isa = PBXBuildFile; fileRef = EABB42588E55EB5D659AEA69 /* AppIcon Watch.icon */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -783,6 +785,8 @@
 		72F479F72B36B95D00FCF22C /* Beginner Quran.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Beginner Quran.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		72F479F92B36B95D00FCF22C /* Al-QuranApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Al-QuranApp.swift"; sourceTree = "<group>"; };
 		72F47A1A2B36BF0300FCF22C /* SplashScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreen.swift; sourceTree = "<group>"; };
+		BF15B789EF00902B4D8E57FB /* AppIcon Phone.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = "AppIcon Phone.icon"; sourceTree = "<group>"; };
+		EABB42588E55EB5D659AEA69 /* AppIcon Watch.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = "AppIcon Watch.icon"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1262,6 +1266,8 @@
 				72CCAE7A2D42D06600871A6A /* Info-Main.plist */,
 				7297658B2FE8E83700691EF5 /* Info-Widget.plist */,
 				729E23802B367CA800E1E0DA /* Assets.xcassets */,
+				BF15B789EF00902B4D8E57FB /* AppIcon Phone.icon */,
+				EABB42588E55EB5D659AEA69 /* AppIcon Watch.icon */,
 				723CE3522FAF113700E83F5A /* Fonts */,
 				727794D7301ED2E90083B534 /* Data */,
 			);
@@ -1578,6 +1584,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				248519D80A8EDF8DA12EDE28 /* AppIcon Phone.icon in Resources */,
 				5F08B6091685456D9177D2D1 /* WaslSigns.json.xz in Resources */,
 				94354D462D6E4237B70DA82E /* AppShortcuts.strings in Resources */,
 				FE8E7A707E7F427B978A853F /* InfoPlist.xcstrings in Resources */,
@@ -1639,6 +1646,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6C6E6DFA6A160F491CEC0E48 /* AppIcon Watch.icon in Resources */,
 				D527A37D96FE4BA5B10047B9 /* AppShortcuts.strings in Resources */,
 				6276FD7CA3F94283AE81F1E5 /* InfoPlist.xcstrings in Resources */,
 				C5358A04F39342A9B072D954 /* Localizable.xcstrings in Resources */,
@@ -2104,7 +2112,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran.Widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -2133,7 +2141,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran.Widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -2300,7 +2308,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2333,7 +2341,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2361,7 +2369,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran.watchkitapp";
 				PRODUCT_NAME = "Beginner Quran";
 				SDKROOT = watchos;
@@ -2392,7 +2400,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.6.6;
+				MARKETING_VERSION = 2.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Quran.Elmallah.Beginner-Quran.watchkitapp";
 				PRODUCT_NAME = "Beginner Quran";
 				SDKROOT = watchos;

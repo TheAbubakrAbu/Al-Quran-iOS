@@ -258,9 +258,33 @@ enum AppIdentifiers {
     static let bundleIdentifier = "com.Quran.Elmallah.Beginner-Quran"
 
     /// The app's App Store id (the number in its store URL): the review links and the update dialog
-    /// (AppUpdateCheck.swift) open the store page by it.
-    static let appStoreID = "6449729655"
+    /// (AppUpdateCheck.swift) open the store page by it. The app picks its own number from the
+    /// three by its bundle id, and these lines are the same in every app on purpose: this file is
+    /// merged into the companion apps, and a single written-out number arrived there unchanged, so
+    /// their "Leave a Review" and "Share" opened Al-Islam's page.
+    static let appStoreIDs = [
+        "com.Quran.Elmallah.Islamic-Pillars": "6449729655",
+        "com.Quran.Elmallah.Beginner-Quran": "6474894373",
+        "com.Quran.Elmallah.Prayer-Times": "6475015493",
+    ]
+    static let appStoreID = appStoreIDs[bundleIdentifier] ?? "6449729655"
     static var appStoreURL: URL { URL(string: "https://apps.apple.com/app/id\(appStoreID)")! }
+
+    /// The app's own URL scheme (Info-Main.plist): what the widgets tap through, and what a shared
+    /// link's web page falls back to. See AppLink.swift. It is the app's name in lowercase letters
+    /// ("alislam", "alquran", "aladhan"), and it is DERIVED on purpose: this file is merged into the
+    /// companion apps, where a written-out "alislam" would arrive unchanged and send their links
+    /// to Al-Islam (`appStoreID` above arrived exactly that way). Each app's Info-Main.plist has to
+    /// register the same word.
+    static let linkScheme = appName.lowercased().filter(\.isLetter)
+    /// Where a shared link lives on the web: `https://<linkHost><linkPath>?quran=2:255`. The host
+    /// serves `.well-known/apple-app-site-association` (Al-Islam's Website folder, one file for the
+    /// three apps), which is what lets iOS open the app straight from the link, and the page at
+    /// `linkPath` sends everyone else to the App Store. The same host is named in the app's
+    /// Associated Domains entitlement: change the three together. The path is the scheme's word,
+    /// so each app has its own folder on the site.
+    static let linkHost = "theabubakrabu.github.io"
+    static let linkPath = "/\(linkScheme)/"
 
     static let backgroundFetchPrayerTimesTaskIdentifier = "\(bundleIdentifier).fetchPrayerTimes"
     /// The overnight BGProcessingTask twin of the refresh above. Processing tasks get the system's
